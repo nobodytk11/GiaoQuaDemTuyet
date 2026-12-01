@@ -31,3 +31,6 @@ crashlytics-build.properties
 # OS
 .DS_Store
 Thumbs.db
+
+# Scenes the test runner leaves behind when a run is interrupted
+/Assets/InitTestScene*
